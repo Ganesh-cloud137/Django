@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Summary</title>
+</head>
+<body>
+   {% if data_dict %}
+    <table>
+        <tr>
+            <th>Item</th>
+            <th>Price</th>
+        </tr>
+        {% for key, value in data_dict.items %}
+        <tr>
+          <td>{{ value.0 }}</td>   <!-- item -->
+<td>{{ value.1 }}</td>   <!-- price -->
+
+        </tr>
+        {% endfor %}
+    </table>
+{% else %}
+    <p>No data available.</p>
+{% endif %}
+
+
+</body>
+</html>

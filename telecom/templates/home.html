@@ -1,0 +1,60 @@
+{%load static%}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    {%block titleblock%}
+    <title>Home</title>
+    {%endblock titleblock%}
+    <link rel="stylesheet" href="{static 'css/demo.css' }">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+</head>
+<body>
+    <!-- <h3>This is response from template file</h3>
+    <h1>Name:{{name}}</h1>
+    <h1>Marks:{{marks}}</h1>
+    <h1>RollNo:{{rollno}}</h1> -->
+    <!-- <br>
+    <h1><hr>Welcome to the Tutorial</h1>
+    <a href="\pyth"><button type="button">python</button></a>
+    <h1>Java</h1>
+    <h1>sql</h1> -->
+<div class="container">
+    <div class="row">
+        <div class="col">
+            {%block navblock%}
+            <nav class="navbar navbar-expand-lg bg-body-tertiary">
+                <div class="container-fluid">
+                  <a class="navbar-brand" href="#">Tutorial</a>
+                  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                  </button>
+                  <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav">
+                      <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Home</a>
+                      </li>
+                      <li class="nav-item">
+                        <a class="nav-link" href="\pyth">python</a>
+                      </li>
+                      <li class="nav-item">
+                        <a class="nav-link" href="#">java</a>
+                      </li>
+                    
+                    </ul>
+                  </div>
+                </div>
+              </nav>
+              {%endblock navblock%}
+              {%block content%}
+              <h1>Amitabh Bacchan</h1>
+              <img src="{% static 'images/amt.jpg' %}" alt="" />
+              {%endblock content%}
+        </div>
+
+    </div>
+
+</div>
+</body>
+</html>

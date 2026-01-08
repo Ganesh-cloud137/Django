@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Product List</h2>
+    <table border="1">
+        <tr>
+            <th>ID</th>
+            <th>NAME</th>
+            <th>PRICE</th>
+            <th>INSURANCE</th>
+            <th>MFG</th>
+            <th>CATEGORY</th>
+        </tr>
+        {%for product in list%}
+        <tr>
+            <td>{{product.pid}}</td>
+            <td>{{product.pname}}</td>
+            <td>{{product.price}}</td>
+            <td>{{product.insurance}}</td>
+            <td>{{product.mfg}}</td>
+            <td>{{product.category}}</td>
+        </tr>
+        {%endfor%}
+
+    </table>
+</body>
+</html>

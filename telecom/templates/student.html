@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <table border="2">
+        <tr>
+        <th>Name</th>
+        <th>Rollno</th>
+        <th>Marks</th>
+        </tr>
+        <tr>
+            {% for student in list %}
+            <td>{{student.name}}</td>
+            <td>{{student.rollno}}</td>
+            <td>{{student.marks}}</td>
+            
+        </tr>
+        {% endfor %}
+    </table>
+    <a href="\sf"><h1><hr>Add More Students</h1></a>
+    
+</body>
+</html>
